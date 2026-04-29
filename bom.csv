@@ -1,0 +1,5 @@
+﻿Name,Quantity,Component
+R1,1,220 kΩ Resistor
+U1,1, Arduino Uno R3
+DIST1,1, Ultrasonic Distance Sensor (4-pin)
+U2,1, LCD 16 x 2
