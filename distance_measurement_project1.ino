@@ -1,20 +1,3 @@
-/*16x2 LCD connection with Arduino Uno R3:
- # LCD RS -->D13
- # LCD  Enable(E)-->D12
- # LCD DB4-->D11
- # LCD DB5->D10
- # LCD DB6-->D9
- #  LCD DB7-->D8
- # LCD RW--> GND
- # LCD GND,V0,RW,LED(- CATHODE)-->pin to ground
-  # LCD VCC,LED(+ ANODE)--> +5V
- 
- HC-SR04 Ultrasonic Sensor connection With  Arduino Uno R3:
- #VCC--> +5V
- #TRIG--> D7
- #ECHO--> D6
- #GND--> pin  to ground
- */
 int distance,time,inch;
 #include<LiquidCrystal.h>
 LiquidCrystal  lcd(13, 12, 11, 10, 9, 8);//LCD INTERFACE(RS,E,DB4,DB5,DB6 AND DB7 resprectively)
